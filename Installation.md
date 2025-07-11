@@ -20,7 +20,7 @@ You will be asked to overwrite the `steam_api64.dll`. Choose "Yes".
 
 
 ### Unpack game files
-This only needs performed one time after installing Aurora. Using the Unpack window, simply click all the unpack buttons 1 time.
+This only needs performed one time after installing Aurora. Using the Unpack window, simply click all the unpack buttons 1 time.  
 ![image](https://github.com/user-attachments/assets/09592f8d-8e3b-4103-862b-2d49e4abb9c0)
 
 
@@ -28,7 +28,8 @@ This only needs performed one time after installing Aurora. Using the Unpack win
 Aurora mods are reordered and enabled/disabled using the Launcher GUI. Items at the top of the list are loaded before items below. This means that if 2 or more mods attempt to alter the same content, the last one in the list will apply.  
 ![image](https://github.com/user-attachments/assets/2d93fd6d-3696-4202-83a4-ce2036963c67)  
 
-Once your mods are configured, press "Launch Thumper" and enjoy!
+Once your mods are configured, press "Launch Thumper" and enjoy!  
+Refer to [this section](https://github.com/anthofoxo/aurora/wiki/Custom-Levels) for how to obtain and load custom levels.
 
 ## Removing Aurora  
 If you no longer want Aurora to open with Thumper, rerun the "Verify integrity of game files" in Steam.  
