@@ -25,6 +25,8 @@ This only needs performed one time after installing Aurora. Using the Unpack win
 
 
 ## Using Aurora
+Aurora is injected as part of the Thumper runtime. To access Aurora simply launch Thumper. Either via steam or directly opening the executable.
+
 Aurora mods are reordered and enabled/disabled using the Launcher GUI. Items at the top of the list are loaded before items below. This means that if 2 or more mods attempt to alter the same content, the last one in the list will apply.  
 ![image](https://github.com/user-attachments/assets/2d93fd6d-3696-4202-83a4-ce2036963c67)  
 
